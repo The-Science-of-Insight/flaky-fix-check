@@ -1,6 +1,8 @@
 {
- "repo": "fix-confirm",
- "dist": "soi-fix-confirm",
+ "repo": "flaky-fix-check",
+ "dist": "soi-flaky-fix-check",
+ "module": "flaky_fix_check",
+ "old_repo": "fix-confirm",
  "tool": "fix_confirm",
  "version": "0.1.0",
  "domain": "agents",

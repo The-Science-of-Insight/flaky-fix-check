@@ -1,7 +1,7 @@
 """Benchmark case for fix_confirm: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import fix_confirm as tool
+import flaky_fix_check as tool
 
 SIZES = {"small": 200, "large": 5000}
 

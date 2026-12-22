@@ -1,22 +1,24 @@
-# fix-confirm
+# flaky-fix-check
 
-[![CI](https://github.com/The-Science-of-Insight/fix-confirm/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/fix-confirm/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-fix-confirm.svg)](https://pypi.org/project/soi-fix-confirm/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/fix-confirm/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/flaky-fix-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/flaky-fix-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-flaky-fix-check.svg)](https://pypi.org/project/soi-flaky-fix-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/flaky-fix-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, a published rerun rule confirmed unchanged fixes far above target.**
 
 fix_confirm is a Python tool: given a test's runs from the error's first failure to the merge, its runs after the merge and the suite's failure history, it returns confirmed, failed again, needs more runs or cannot confirm, with warnings. Use it to decide when a fix for an intermittently failing test has held. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `fix_confirm`. Import it as `flaky_fix_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agent systems case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/agents/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/agents/2026-12-17/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/agents/2026-12-17/software/) · [research log](https://insight.agenticstandardmodel.ai/agents/2026-12-17/log/).
+Agent systems case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/agents/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/agents/2026-12-17/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/agents/2026-12-17/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/agents/2026-12-17/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-fix-confirm
+pip install soi-flaky-fix-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import fix_confirm
+import flaky_fix_check
 ```
 
 ```bash
-fix-confirm --help          # or: python -m fix_confirm --help
+flaky-fix-check --help          # or: python -m flaky_fix_check --help
 ```
 
 | Function |
@@ -45,6 +47,10 @@ fix-confirm --help          # or: python -m fix_confirm --help
 | `fit_prior(counts, runs, grid=61)` |
 | `check_clustering(results)` |
 | `confirm(window, after, method="eb", prior=None, alpha=ALPHA, history=None)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -125,7 +131,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/fix-confirm/](https://the-science-of-insight.github.io/fix-confirm/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/flaky-fix-check/](https://the-science-of-insight.github.io/flaky-fix-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

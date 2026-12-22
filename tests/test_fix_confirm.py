@@ -13,7 +13,7 @@ from contextlib import redirect_stderr, redirect_stdout
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-import fix_confirm as fc  # noqa: E402
+import flaky_fix_check as fc  # noqa: E402
 iv = load_study()  # noqa: E402
 
 RESULTS = json.load(open(os.path.join(HERE, "results.json")))["results"]

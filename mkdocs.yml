@@ -1,8 +1,8 @@
-site_name: fix-confirm
+site_name: flaky-fix-check
 site_description: "In simulation, a published rerun rule confirmed unchanged fixes far above target"
-site_url: https://the-science-of-insight.github.io/fix-confirm/
-repo_url: https://github.com/The-Science-of-Insight/fix-confirm
-repo_name: The-Science-of-Insight/fix-confirm
+site_url: https://the-science-of-insight.github.io/flaky-fix-check/
+repo_url: https://github.com/The-Science-of-Insight/flaky-fix-check
+repo_name: The-Science-of-Insight/flaky-fix-check
 theme:
   name: material
   features: [content.code.copy]
